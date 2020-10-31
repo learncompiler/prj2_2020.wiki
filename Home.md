@@ -14,4 +14,4 @@ of the capabilities held at each program point, which we call place capability s
 
 下一步计划：
 
-尽快阅读论文。
+尽快在下周阅读完论文。
